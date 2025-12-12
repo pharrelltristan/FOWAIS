@@ -1,0 +1,11 @@
+id,product_name,stock_current,expiry_date,total_penjualan,sales_monthly,sales_w1,sales_w2,sales_w3,is_holiday_next_week,predicted_demand,action_status
+1,Roti Tawar,45,2025-12-17,82.0,0,0,0,0,0,13,DISCOUNT (Urgent Sale)
+2,Susu UHT,61,2025-12-22,129.0,0,0,0,0,0,13,DISCOUNT (Overstock)
+3,Sayur Bayam,44,2025-12-25,82.0,0,0,0,0,0,13,DISCOUNT (Overstock)
+4,Daging Ayam,36,2025-12-21,96.0,0,0,0,0,0,13,DISCOUNT (Overstock)
+5,Pisang,46,2025-12-10,111.0,0,0,0,0,0,13,DISPOSE
+6,Yoghurt,71,2025-12-19,84.0,0,0,0,0,0,13,DISCOUNT (Urgent Sale)
+7,Ikan Salmon,40,2025-12-15,138.0,0,0,0,0,0,13,AUTO-DONATE
+8,ayam bakar,200,2025-12-19,,170,0,0,0,0,58,DISCOUNT (Urgent Sale)
+9,asam lambung,20,2025-12-19,,120,0,0,0,0,40,DISCOUNT (Urgent Sale)
+10,kuda,20,2025-12-22,,80,0,0,0,0,Wait,Wait
